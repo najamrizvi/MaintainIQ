@@ -1,0 +1,38 @@
+﻿# Python virtual environments
+.venv/
+venv/
+env/
+
+# Local datasets and generated experiment artifacts
+/data/
+/artifacts/
+
+# Python cache and compiled files
+__pycache__/
+*.py[cod]
+
+# Local backups and temporary files
+*.bak
+*.pre-*
+*.tmp
+
+# Model binaries and serialized objects
+*.joblib
+*.pkl
+*.pickle
+
+# Archives
+*.zip
+
+# Secrets and local environment settings
+.env
+.env.*
+
+# Development caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Build outputs
+build/
+dist/
