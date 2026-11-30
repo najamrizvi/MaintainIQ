@@ -117,7 +117,7 @@ Local datasets, generated artifacts, model binaries, virtual environments, and t
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/MaintainIQ.git
+git clone https://github.com/najamrizvi/MaintainIQ.git
 cd MaintainIQ
 ```
 
